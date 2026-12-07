@@ -812,6 +812,16 @@
 		)
 		(uuid "d9eefee0-d1c4-4a6d-8d49-3d87aac70e05")
 	)
+	(text "2 decoupling capacitors? or only 1? Which value is good"
+		(exclude_from_sim no)
+		(at 52.578 48.006 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "db9e5846-7dcb-4965-8b12-2747ed5d9879")
+	)
 	(junction
 		(at 134.62 60.96)
 		(diameter 0)
