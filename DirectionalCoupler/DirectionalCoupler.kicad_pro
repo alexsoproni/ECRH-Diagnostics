@@ -661,7 +661,7 @@
         "uuid": "e1d88cc7-f81e-4ccd-9eed-cc34ac83382b"
       }
     ],
-    "used_designators": "J1-6,L1-6,D1-6,#PWR1-29,FL1-3,U1,C1-12,#SYM1,R1-20,Q1-10,H1-4",
+    "used_designators": "J1-6,L1-9,D1-6,#PWR1-36,FL1-3,U1,C1-19,#SYM1,R1-23,Q1-10,H1-4",
     "variants": []
   },
   "sheets": [
@@ -670,16 +670,8 @@
       "Root"
     ],
     [
-      "193abfed-16a5-454f-a838-93b13d763433",
+      "f6b3f082-66b0-4800-bf94-3b45b95b1616",
       "Discrete Matcher"
-    ],
-    [
-      "6622cfea-496f-4ac3-8788-98153ac0ddee",
-      "Bias Switch3"
-    ],
-    [
-      "3381b891-bc16-4205-93c8-edd82ae673e8",
-      "Bias Switch1"
     ],
     [
       "7f604177-1119-4a80-b944-05be8dc46258",
@@ -688,6 +680,14 @@
     [
       "bdc28d3b-eed9-4f08-949b-f7eac878f3e5",
       "Bias Switch4"
+    ],
+    [
+      "6622cfea-496f-4ac3-8788-98153ac0ddee",
+      "Bias Switch3"
+    ],
+    [
+      "3381b891-bc16-4205-93c8-edd82ae673e8",
+      "Bias Switch1"
     ]
   ],
   "text_variables": {},
